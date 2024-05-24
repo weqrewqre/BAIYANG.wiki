@@ -1,1 +1,2 @@
-BAIYANG
+This is a game that focuses on training your observation of fishes with changing postures and different shapes. On the start interface, you can freely choose different levels to start challenges. Each level corresponds to a different number of pictures, including 16, 25 and 36 options. When the challenge starts, you will see a beautiful fish pattern, and your task is to accurately find the one that is exactly the same as the given pattern among the many patterns within the specified time. Remember, you can only click once within the allotted time! Finally see how many points you can get and constantly challenge the limits of your observation skills.
+# **Email:[fdisoiruwer@hotmail.com](mailto:fdisoiruwer@hotmail.com)**
